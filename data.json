@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-11-29T07:53:38+00:00",
+ "generated_at": "2026-11-29T13:18:03+00:00",
  "is_sample": false,
  "data_date": "2026-11-29",
  "counts": {
@@ -16,11 +16,11 @@
    "ticker": "NEAR",
    "name": "NEAR Protocol",
    "light": "YELLOW",
-   "score": -0.093,
-   "reasons": "trend mixed (-26% vs 50d)",
+   "score": -0.268,
+   "reasons": "trend mixed (-27% vs 50d)",
    "note": null,
-   "price": 2.94,
-   "chg_24h_pct": -2.88124,
+   "price": 2.92,
+   "chg_24h_pct": -1.53916,
    "prev_light": "YELLOW"
   },
   {
@@ -29,12 +29,25 @@
    "ticker": "QNT",
    "name": "Quant",
    "light": "YELLOW",
-   "score": -0.447,
+   "score": -0.622,
    "reasons": "trend mixed (-22% vs 50d)",
    "note": null,
-   "price": 139.77,
-   "chg_24h_pct": -3.56444,
+   "price": 139.39,
+   "chg_24h_pct": -1.4412,
    "prev_light": "YELLOW"
+  },
+  {
+   "coin": "XMR",
+   "id": "monero",
+   "ticker": "XMR",
+   "name": "Monero",
+   "light": "RED",
+   "score": 0.089,
+   "reasons": "below 200d MA (-3%)",
+   "note": null,
+   "price": 430.39,
+   "chg_24h_pct": -2.44605,
+   "prev_light": "RED"
   },
   {
    "coin": "TRX",
@@ -43,23 +56,10 @@
    "name": "TRON",
    "light": "RED",
    "score": -0.054,
-   "reasons": "below 200d MA (-9%)",
+   "reasons": "below 200d MA (-10%)",
    "note": null,
-   "price": 0.300273,
-   "chg_24h_pct": -0.09988,
-   "prev_light": "RED"
-  },
-  {
-   "coin": "XMR",
-   "id": "monero",
-   "ticker": "XMR",
-   "name": "Monero",
-   "light": "RED",
-   "score": -0.086,
-   "reasons": "below 200d MA (-7%)",
-   "note": null,
-   "price": 414.92,
-   "chg_24h_pct": -2.07678,
+   "price": 0.297116,
+   "chg_24h_pct": -1.06458,
    "prev_light": "RED"
   },
   {
@@ -69,10 +69,10 @@
    "name": "Bitcoin",
    "light": "RED",
    "score": -0.092,
-   "reasons": "below 200d MA (-17%)",
+   "reasons": "below 200d MA (-18%)",
    "note": null,
-   "price": 59472.0,
-   "chg_24h_pct": -0.46091,
+   "price": 58869.0,
+   "chg_24h_pct": -0.50837,
    "prev_light": "RED"
   },
   {
@@ -84,8 +84,8 @@
    "score": -0.164,
    "reasons": "below 200d MA (-30%)",
    "note": null,
-   "price": 0.05663,
-   "chg_24h_pct": -0.42444,
+   "price": 0.056306,
+   "chg_24h_pct": -0.32867,
    "prev_light": "RED"
   },
   {
@@ -95,10 +95,10 @@
    "name": "IOTA",
    "light": "RED",
    "score": -0.209,
-   "reasons": "below 200d MA (-24%)",
+   "reasons": "below 200d MA (-26%)",
    "note": null,
-   "price": 0.03201291,
-   "chg_24h_pct": -1.07737,
+   "price": 0.03118931,
+   "chg_24h_pct": -2.79579,
    "prev_light": "RED"
   },
   {
@@ -108,10 +108,10 @@
    "name": "BNB",
    "light": "RED",
    "score": -0.213,
-   "reasons": "below 200d MA (-15%); illiquid (vol/mcap 0.46%)",
+   "reasons": "below 200d MA (-16%)",
    "note": null,
-   "price": 551.77,
-   "chg_24h_pct": 0.13237,
+   "price": 546.87,
+   "chg_24h_pct": -0.6193,
    "prev_light": "RED"
   },
   {
@@ -123,8 +123,8 @@
    "score": -0.327,
    "reasons": "below 200d MA (-15%)",
    "note": null,
-   "price": 0.02527179,
-   "chg_24h_pct": 0.54132,
+   "price": 0.02528162,
+   "chg_24h_pct": 0.45486,
    "prev_light": "RED"
   },
   {
@@ -136,8 +136,21 @@
    "score": -0.446,
    "reasons": "below 200d MA (-19%)",
    "note": null,
-   "price": 0.077492,
-   "chg_24h_pct": -2.1968,
+   "price": 0.077452,
+   "chg_24h_pct": -1.61504,
+   "prev_light": "RED"
+  },
+  {
+   "coin": "XRP",
+   "id": "ripple",
+   "ticker": "XRP",
+   "name": "XRP",
+   "light": "RED",
+   "score": -0.468,
+   "reasons": "below 200d MA (-24%)",
+   "note": null,
+   "price": 0.925872,
+   "chg_24h_pct": -1.31872,
    "prev_light": "RED"
   },
   {
@@ -147,10 +160,10 @@
    "name": "Avalanche",
    "light": "RED",
    "score": -0.478,
-   "reasons": "below 200d MA (-18%)",
+   "reasons": "below 200d MA (-19%)",
    "note": null,
-   "price": 6.43,
-   "chg_24h_pct": -1.54722,
+   "price": 6.35,
+   "chg_24h_pct": -1.95926,
    "prev_light": "RED"
   },
   {
@@ -162,8 +175,8 @@
    "score": -0.486,
    "reasons": "below 200d MA (-8%)",
    "note": null,
-   "price": 59.88,
-   "chg_24h_pct": -0.31554,
+   "price": 59.31,
+   "chg_24h_pct": -0.41141,
    "prev_light": "RED"
   },
   {
@@ -173,10 +186,10 @@
    "name": "Chainlink",
    "light": "RED",
    "score": -0.51,
-   "reasons": "below 200d MA (-8%)",
+   "reasons": "below 200d MA (-9%)",
    "note": null,
-   "price": 9.28,
-   "chg_24h_pct": 1.14842,
+   "price": 9.17,
+   "chg_24h_pct": 0.12618,
    "prev_light": "RED"
   },
   {
@@ -186,10 +199,23 @@
    "name": "Bitcoin Cash",
    "light": "RED",
    "score": -0.537,
-   "reasons": "below 200d MA (-17%)",
+   "reasons": "below 200d MA (-19%)",
    "note": null,
-   "price": 209.0,
-   "chg_24h_pct": 1.1771,
+   "price": 205.55,
+   "chg_24h_pct": 0.2312,
+   "prev_light": "RED"
+  },
+  {
+   "coin": "ETH",
+   "id": "ethereum",
+   "ticker": "ETH",
+   "name": "Ethereum",
+   "light": "RED",
+   "score": -0.596,
+   "reasons": "below 200d MA (-22%)",
+   "note": null,
+   "price": 1632.86,
+   "chg_24h_pct": -0.81948,
    "prev_light": "RED"
   },
   {
@@ -201,8 +227,8 @@
    "score": -0.604,
    "reasons": "below 200d MA (-32%)",
    "note": null,
-   "price": 0.122768,
-   "chg_24h_pct": -1.30867,
+   "price": 0.12174,
+   "chg_24h_pct": -1.60322,
    "prev_light": "RED"
   },
   {
@@ -212,23 +238,10 @@
    "name": "Rain",
    "light": "RED",
    "score": -0.637,
-   "reasons": "below 200d MA (-83%); illiquid (vol/mcap 0.44%)",
+   "reasons": "below 200d MA (-83%); illiquid (vol/mcap 0.36%)",
    "note": null,
-   "price": 0.0020333,
-   "chg_24h_pct": -7.09784,
-   "prev_light": "RED"
-  },
-  {
-   "coin": "XRP",
-   "id": "ripple",
-   "ticker": "XRP",
-   "name": "XRP",
-   "light": "RED",
-   "score": -0.643,
-   "reasons": "below 200d MA (-24%)",
-   "note": null,
-   "price": 0.932586,
-   "chg_24h_pct": -1.26035,
+   "price": 0.002011,
+   "chg_24h_pct": -8.13562,
    "prev_light": "RED"
   },
   {
@@ -240,21 +253,21 @@
    "score": -0.654,
    "reasons": "below 200d MA (-27%)",
    "note": null,
-   "price": 0.143501,
-   "chg_24h_pct": -2.08423,
+   "price": 0.142377,
+   "chg_24h_pct": -2.33071,
    "prev_light": "RED"
   },
   {
-   "coin": "ETH",
-   "id": "ethereum",
-   "ticker": "ETH",
-   "name": "Ethereum",
+   "coin": "ZEC",
+   "id": "zcash",
+   "ticker": "ZEC",
+   "name": "Zcash",
    "light": "RED",
-   "score": -0.688,
-   "reasons": "below 200d MA (-21%)",
+   "score": -0.699,
+   "reasons": "below 200d MA (-12%)",
    "note": null,
-   "price": 1651.33,
-   "chg_24h_pct": -0.30552,
+   "price": 719.2,
+   "chg_24h_pct": 0.10463,
    "prev_light": "RED"
   },
   {
@@ -264,10 +277,10 @@
    "name": "Hedera",
    "light": "RED",
    "score": -0.737,
-   "reasons": "below 200d MA (-32%)",
+   "reasons": "below 200d MA (-33%)",
    "note": null,
-   "price": 0.051817,
-   "chg_24h_pct": -2.65997,
+   "price": 0.051445,
+   "chg_24h_pct": -2.80018,
    "prev_light": "RED"
   },
   {
@@ -279,21 +292,8 @@
    "score": -0.752,
    "reasons": "below 200d MA (-15%)",
    "note": null,
-   "price": 43.49,
-   "chg_24h_pct": -1.40345,
-   "prev_light": "RED"
-  },
-  {
-   "coin": "SOL",
-   "id": "solana",
-   "ticker": "SOL",
-   "name": "Solana",
-   "light": "RED",
-   "score": -0.753,
-   "reasons": "below 200d MA (-19%)",
-   "note": null,
-   "price": 70.9,
-   "chg_24h_pct": -0.36185,
+   "price": 43.25,
+   "chg_24h_pct": -1.22011,
    "prev_light": "RED"
   },
   {
@@ -305,21 +305,21 @@
    "score": -0.779,
    "reasons": "below 200d MA (-3%); illiquid (vol/mcap 0.01%)",
    "note": null,
-   "price": 9.16,
-   "chg_24h_pct": 1.21728,
+   "price": 9.15,
+   "chg_24h_pct": 1.04988,
    "prev_light": "RED"
   },
   {
-   "coin": "ZEC",
-   "id": "zcash",
-   "ticker": "ZEC",
-   "name": "Zcash",
+   "coin": "SOL",
+   "id": "solana",
+   "ticker": "SOL",
+   "name": "Solana",
    "light": "RED",
-   "score": -0.874,
-   "reasons": "below 200d MA (-12%)",
+   "score": -0.928,
+   "reasons": "below 200d MA (-19%)",
    "note": null,
-   "price": 719.84,
-   "chg_24h_pct": -2.54909,
+   "price": 70.55,
+   "chg_24h_pct": -0.20519,
    "prev_light": "RED"
   },
   {
@@ -331,8 +331,8 @@
    "score": -1.742,
    "reasons": "unlock 2026-11-29 (2.5%)",
    "note": null,
-   "price": 63.06,
-   "chg_24h_pct": -1.44415,
+   "price": 63.01,
+   "chg_24h_pct": 0.59692,
    "prev_light": "RED"
   }
  ],
